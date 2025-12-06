@@ -1,7 +1,21 @@
 import numpy as np
-import pandas as pd
 import json
+import os
+import sys
+
+# Add current directory to path to import local model module
+current_dir = os.path.dirname(os.path.abspath(__file__))
+if current_dir not in sys.path:
+    sys.path.insert(0, current_dir)
+
 from model import CustomLogisticRegression, CustomScaler
+
+# Pandas only needed for batch predictions (not used in API)
+try:
+    import pandas as pd
+    PANDAS_AVAILABLE = True
+except ImportError:
+    PANDAS_AVAILABLE = False
 
 
 def load_model_and_scaler(model_file, scaler_file):
@@ -56,6 +70,9 @@ def predict_batch(df, feature_names, model, scaler):
     df: pandas DataFrame с колонками = признаки
     feature_names: список имён признаков в правильном порядке
     """
+    if not PANDAS_AVAILABLE:
+        raise ImportError("pandas is required for batch predictions. Install it with: pip install pandas")
+
     X = df[feature_names].values
     X_scaled = scaler.transform(X)
 
