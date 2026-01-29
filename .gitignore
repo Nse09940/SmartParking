@@ -1,5 +1,149 @@
-venv/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Flask
+instance/
+.webassets-cache
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 .DS_Store
-.streamlit/
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+# Avoid committing pubspec.lock for libraries, but keep it for applications
+# smart_parking_app/pubspec.lock
+
+# Flutter/Dart - Web
+smart_parking_app/.dart_tool/
+smart_parking_app/build/
+
+# Flutter/Dart - Generated files
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+
+# Coverage
+coverage/
+*.lcov
+
+# Android
+*.iml
+.gradle
+smart_parking_app/android/.gradle/
+smart_parking_app/android/captures/
+smart_parking_app/android/gradlew
+smart_parking_app/android/gradlew.bat
+smart_parking_app/android/local.properties
+smart_parking_app/android/.project
+smart_parking_app/android/.settings/
+smart_parking_app/android/app/debug/
+smart_parking_app/android/app/profile/
+smart_parking_app/android/app/release/
+
+# iOS
+smart_parking_app/ios/Pods/
+smart_parking_app/ios/.symlinks/
+smart_parking_app/ios/Flutter/Flutter.framework
+smart_parking_app/ios/Flutter/Flutter.podspec
+smart_parking_app/ios/Flutter/Generated.xcconfig
+smart_parking_app/ios/Flutter/app.flx
+smart_parking_app/ios/Flutter/app.zip
+smart_parking_app/ios/Flutter/flutter_assets/
+smart_parking_app/ios/ServiceDefinitions.json
+smart_parking_app/ios/Runner/GeneratedPluginRegistrant.*
+
+# Windows
+smart_parking_app/windows/flutter/generated_plugin_registrant.cc
+smart_parking_app/windows/flutter/generated_plugin_registrant.h
+smart_parking_app/windows/flutter/generated_plugins.cmake
+
+# macOS
+smart_parking_app/macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Linux
+smart_parking_app/linux/flutter/generated_plugin_registrant.cc
+smart_parking_app/linux/flutter/generated_plugin_registrant.h
+smart_parking_app/linux/flutter/generated_plugins.cmake
+
+# Web
+smart_parking_app/web/.dart_tool/
+
+# Miscellaneous
+*.class
+*.lock
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+
+# IntelliJ
+*.iws
+out/
+
+# Visual Studio Code
+.classpath
+.project
+.settings/
+
+# Символические ссылки
+.fvm/
+
+# Sensitive or large files
+*.key
+*.mobileprovision
+*.orig.*
+*.cer
+*.p12
+*.p8
+
+# Temporary files
+*.tmp
+*.temp
+.~*
+
+# HTML demo file (optional - remove this line if you want to keep index.html)
+index.html
